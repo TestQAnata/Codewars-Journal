@@ -37,8 +37,8 @@
 
 ## 🛠️ Что я использую
 
-- **Языки:** Java (основной), Python (изучаю)
-- **Инструменты:** GitHub, VS Code, терминал
+- **Языки:** Java (основной, изучаю)
+- **Инструменты:** GitHub, IntelljIdea, терминал
 - **Подход:** Сначала решаю сама, потом смотрю чужие решения и анализирую, что можно было сделать лучше
 
 ---
@@ -54,7 +54,7 @@
 
 ## 📎 Полезные ссылки
 
-- [Мой профиль на Codewars](https://www.codewars.com/users/TestQAnata) — добавьте свою ссылку, если есть
+- [Мой профиль на Codewars](https://www.codewars.com/users/TestQAnata) 
 - [Моё портфолио тестировщика](https://github.com/TestQAnata/qa-portfolio) — мои тест-кейсы, баг-репорты и проекты
 - [Документация Java](https://docs.oracle.com/en/java/)
 
